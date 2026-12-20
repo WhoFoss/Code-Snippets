@@ -1,0 +1,1 @@
+> A demo progress bar script for the terminal. It counts from 1 to 100, redrawing a 40-character bar on the same line at each step (`#` for completed, `-` for remaining), with a 0.1-second pause per iteration, and ends with "Done!".
